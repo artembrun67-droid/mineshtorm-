@@ -37,7 +37,6 @@ jobs:
           cd ml
           grep -rl --include=strings.xml -E "MojoLauncher|PojavLauncher" . | xargs -r sed -i -E 's/MojoLauncher|PojavLauncher/MineShtorm/g'
           grep -rl --include=*.xml -E 'app_name' . | head -0
-          for d in $(find . -type d -path '*res/mipmap-*'); do cp ../overlay/logo.png $d/ic_launcher.png 2>/dev/null || true; cp ../overlay/logo.png $d/ic_launcher_round.png 2>/dev/null || true; done
           find . -name colors.xml -path '*values/*' | xargs -r sed -i -E 's/(name="(colorAccent|colorPrimary)">)#[0-9A-Fa-f]{6,8}/\1#FF6D00/'
       - name: Bundle StormVisuals mod
         run: echo "Mod jar from the 'mod' job goes into the game's mods folder"
