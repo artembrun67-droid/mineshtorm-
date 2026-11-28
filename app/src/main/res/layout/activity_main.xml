@@ -1,0 +1,8 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#160A04" android:padding="18dp">
+<TextView android:text="MineShStorm" android:textSize="30sp" android:textStyle="bold" android:textColor="#FF9D00" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<TextView android:id="@+id/status" android:text="Ready" android:textColor="#FFFFFF" android:layout_marginTop="20dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+<ProgressBar android:id="@+id/progress" style="@android:style/Widget.ProgressBar.Horizontal" android:max="100" android:layout_width="match_parent" android:layout_height="12dp"/>
+<Button android:id="@+id/play" android:text="▶  Грати" android:textSize="20sp" android:backgroundTint="#FF7A00" android:layout_width="match_parent" android:layout_height="64dp" android:layout_marginTop="20dp"/>
+<Button android:id="@+id/msButton" android:text="MS" android:textSize="18sp" android:textStyle="bold" android:backgroundTint="#8E3B00" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="10dp"/>
+<FrameLayout android:id="@+id/content" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+</LinearLayout>

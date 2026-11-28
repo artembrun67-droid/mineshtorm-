@@ -1,0 +1,1 @@
+<resources><style name="Theme.MineShtorm" parent="Theme.Material3.Dark.NoActionBar"><item name="android:fontFamily">sans</item><item name="android:windowBackground">#160A04</item><item name="android:statusBarColor">#160A04</item><item name="android:navigationBarColor">#160A04</item></style></resources>
